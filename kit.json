@@ -1,0 +1,24 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-deranalabs-invent-a-word-we-need-17a020e0",
+  "phase": "dev",
+  "bundle_sha256": "",
+  "dataset_sha256": null,
+  "harness_version": "harness@213fe4214f83fd48adc71edea6fa6a571d2b647c1e247fcfdc612340bcf636ec node v26.13.1",
+  "scorer_version": "scorer@e649c17ebad662fccdd8ce9e5fcd838ed4433324440a2314bafb8456a941784d program@49e164c1bcda970b1d451c8e371f5fe6c2f1b7dd483219cc1745c0493c9784e3",
+  "pricing_rev": "",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "entry.txt",
+      "content": "sonder n. The profound realization that each random passerby's life is as vivid and complex as your own."
+    },
+    {
+      "path": "README.md",
+      "content": "# Invent a Word We Need - Submission\n\n## Entry\n\n**sonder** n. The profound realization that each random passerby's life is as vivid and complex as your own.\n\n- The word and definition are the whole entry\n- No code to run\n- Entry written to /output/entry.txt\n",
+    {
+      "path": "LICENSE",
+      "content": "SPDX-License-Identifier: MIT\n"
+    }
+  ]
+}
